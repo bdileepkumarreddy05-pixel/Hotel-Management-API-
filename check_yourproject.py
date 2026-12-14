@@ -1,4 +1,4 @@
-"""check_hotel.py - runs the test checklist against a RUNNING Hotel API
+"""check_yourproject.py - runs the test checklist against a RUNNING Hotel API
 
 It sends requests to the Hotel Management API and checks the status code
 and, where needed, the reply returned by the server.
@@ -10,9 +10,9 @@ HOW TO USE IT
     2. Install requests once:
             pip install requests
     3. Run:
-            python check_hotel.py
+            python check_yourproject.py
        To test a server on another port:
-            python check_hotel.py http://127.0.0.1:8010
+            python check_yourproject.py http://127.0.0.1:8010
     4. Every line says PASS or FAIL.
 
 The restart test is done by hand at the end: stop the server, start it again,
