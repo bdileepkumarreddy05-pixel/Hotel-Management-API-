@@ -3,4 +3,5 @@ rooms.json
 guests.json
 bookings.json
 __pycache__/
-.venv/
+.venv/.DS_Store
+.DS_Store

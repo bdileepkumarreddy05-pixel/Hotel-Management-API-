@@ -4,7 +4,7 @@ This is a small hotel management API made using FastAPI. It stores room, guest a
 
 ## Run
 
-Python 3.10 or newer is needed.
+Python 3.11 or newer is needed.
 
     pip install -r requirements.txt
     uvicorn main:app --reload
@@ -43,7 +43,7 @@ A room is shown as `maintenance` when its maintenance flag is on, and as `occupi
 
 Start with a clean set of JSON files and use `/docs` to try the requests below. Enter the correct `X-Role` value for protected requests. The examples use `?today=2030-01-01` so that the date checks give the same result each time.
 
-For the automatic checks, start the server in one terminal and run `python check_hotel.py` in another terminal. The script sends requests to the running API and prints PASS or FAIL. You can also give it a different server address, for example `python check_hotel.py http://127.0.0.1:8010`. It changes the JSON data, so delete the three JSON files and restart the server before running it again.
+For the automatic checks, start the server in one terminal and run `python check_yourproject.py` in another terminal. The script sends requests to the running API and prints PASS or FAIL. You can also give it a different server address, for example `python check_yourproject.py http://127.0.0.1:8010`. It changes the JSON data, so delete the three JSON files and restart the server before running it again.
 
 1. Open `GET /health` without a role. It should return 200.
 2. Open `GET /rooms` without a role. It should return the 4 starter rooms.
@@ -110,6 +110,8 @@ The `today` option can be used with `POST /bookings` and `POST /bookings/{bookin
 - `main.py` - the main program, with settings, JSON storage, models, helper functions and endpoints.
 - `rooms.json`, `guests.json`, `bookings.json` - created automatically when the API first runs.
 - `requirements.txt` - the Python packages needed for the project.
-- `check_hotel.py` - runs the automatic checks against the API.
+- `check_yourproject.py` - runs the automatic checks against the API.
 - `README.md` - run instructions and the testing checklist.
 - `.gitignore` - tells Git which generated files and folders to leave out.
+- `DESIGN_NOTE.md` - a one-page explanation of the project domain, models, roles, storage and business rules.
+- `team.txt` - the team name and the names and roll numbers of all team members.
